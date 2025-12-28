@@ -1,0 +1,16 @@
+body
+{
+text-align:center;
+font-family:Arial;
+}
+input,textarea,button
+{
+margin:5px;
+padding:8px
+}
+button
+{
+background:#007bff;
+color:pink;
+border:none
+}

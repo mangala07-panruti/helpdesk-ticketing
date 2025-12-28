@@ -1,0 +1,13 @@
+<h2>User Dashboard</h2>
+
+<form action="/create_ticket" method="post">
+<input name="title" placeholder="Issue Title"><br>
+<textarea name="description"></textarea><br>
+<button>Create Ticket</button>
+</form>
+
+<h3>Your Tickets</h3>
+
+{% for t in tickets %}
+<p>{{t.title}} - {{t.status}}</p>
+{% endfor %}

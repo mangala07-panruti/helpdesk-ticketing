@@ -1,0 +1,14 @@
+<h2>Admin Dashboard</h2>
+
+{% for t in tickets %}
+<form action="/update_status" method="post">
+<p>{{t.title}}</p>
+<input type="hidden" name="id" value="{{loop.index}}">
+<select name="status">
+<option>Open</option>
+<option>In Progress</option>
+<option>Resolved</option>
+</select>
+<button>Update</button>
+</form>
+{% endfor %}
